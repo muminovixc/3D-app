@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from "react";
 // Position follows the click point, clamped inside viewport.
 
 const ROWS = [
-  { keys: ["←", "↑", "↓","→"],      color: "#5285e0", label: "Move XZ"   },
-   { keys: ["drag"],              color: "#5285e0", label: "Move XZ"   },
+  { keys: ["←", "↑", "↓","→"],      color: "#5285e0", label: "Move"   },
+   { keys: ["drag"],              color: "#5285e0", label: "Move"   },
   { keys: ["Shift", "+", "← ↑ ↓ →"], color: "#e09052", label: "Rotate"  },
   { keys: ["Ctrl",  "+", "↑ ↓",], color: "#52b352", label: "Up or Down"    },
 ];
