@@ -40,9 +40,9 @@ export default function Toolbar({ is2D, onToggle2D }) {
       <div className="bg-white border border-gray-200 rounded-xl shadow-sm overflow-hidden">
         <SectionLabel>Modifier keys</SectionLabel>
         <div className="pb-3 px-3 flex flex-col gap-2">
-          <ModifierRow mod="WASD OR drag"     color="#5285e0" label="Move XZ"   />
-          <ModifierRow mod="Shift" color="#e09052" label="Rotate"    />
-          <ModifierRow mod="Ctrl"  color="#52b352" label="Move Y"    />
+          <ModifierRow mod="← ↑ ↓ → OR drag"     color="#5285e0" label="Move"   />
+          <ModifierRow mod="Shift + ← ↑ ↓ →" color="#e09052" label="Rotate"    />
+          <ModifierRow mod="Ctrl + ↑ ↓ "  color="#52b352" label="Up or Down"    />
         </div>
         <div className="px-3 pb-3">
           <p className="font-mono text-[9px] text-gray-400 leading-relaxed">

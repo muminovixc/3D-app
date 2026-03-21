@@ -5,10 +5,10 @@ import { useEffect, useRef, useState } from "react";
 // Position follows the click point, clamped inside viewport.
 
 const ROWS = [
-  { keys: ["W","A","S","D"],      color: "#5285e0", label: "Move XZ"   },
+  { keys: ["←", "↑", "↓","→"],      color: "#5285e0", label: "Move XZ"   },
    { keys: ["drag"],              color: "#5285e0", label: "Move XZ"   },
-  { keys: ["Shift", "+", "WASD"], color: "#e09052", label: "Rotate"  },
-  { keys: ["Ctrl",  "+", "W,S",], color: "#52b352", label: "Move Y"    },
+  { keys: ["Shift", "+", "← ↑ ↓ →"], color: "#e09052", label: "Rotate"  },
+  { keys: ["Ctrl",  "+", "↑ ↓",], color: "#52b352", label: "Up or Down"    },
 ];
 
 const SHOW_MS    = 3000;

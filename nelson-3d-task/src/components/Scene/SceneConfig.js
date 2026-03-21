@@ -1,13 +1,3 @@
-// ─── Scene configuration ──────────────────────────────────────────────────────
-//
-// MODEL_ORIGINS defines where each model resets to.
-// Keys must match the exact Firestore document IDs for your models.
-//
-// To find your IDs: open Firestore console → "models" collection → copy doc IDs.
-// Common patterns: "house_a", "houseA", auto-generated IDs like "XkQ2mN..."
-//
-// house_a → origin (0, 0, 0)
-// house_b → offset on X so they never overlap after reset
 
 export const MODEL_ORIGINS = {
   house_a: { position: { x: -2, y: 0, z: 0 }, rotation: { x: 0, y: 0, z: 0 } },
