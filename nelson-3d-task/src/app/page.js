@@ -178,8 +178,8 @@ export default function Home() {
 
   return (
     <main className="h-screen w-full overflow-hidden relative bg-[#f0ede8]">
-
-      {/* 3D Canvas */}
+      <title>Nelson 3D</title>
+      
       {!loading && !error && (
         <Viewer
           models={models}
@@ -195,6 +195,8 @@ export default function Home() {
           onOverlapChange={setOverlapping}
         />
       )}
+
+
 
       {/* Initial data loading */}
       {loading && (

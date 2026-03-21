@@ -229,6 +229,7 @@ export default function Viewer({
 
   return (
     <div className="relative w-full h-full">
+    <title>Nelson 3D</title>
       <SceneLoader visible={!sceneReady} />
       <Canvas
         shadows
